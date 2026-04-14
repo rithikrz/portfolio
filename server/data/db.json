@@ -1,0 +1,49 @@
+{
+  "skills": [
+    { "id": "s1", "name": "React / TypeScript", "level": 92, "category": "frontend" },
+    { "id": "s2", "name": "Next.js", "level": 85, "category": "frontend" },
+    { "id": "s3", "name": "Tailwind CSS", "level": 90, "category": "frontend" },
+    { "id": "s4", "name": "Web Performance", "level": 78, "category": "frontend" },
+    { "id": "s5", "name": "Vite / Build tooling", "level": 82, "category": "tools" },
+    { "id": "s6", "name": "Git / CI", "level": 80, "category": "tools" },
+    { "id": "s7", "name": "Figma", "level": 72, "category": "tools" },
+    { "id": "s8", "name": "Node.js / Express", "level": 68, "category": "others" },
+    { "id": "s9", "name": "REST APIs", "level": 75, "category": "others" },
+    { "id": "s10", "name": "Accessibility", "level": 77, "category": "others" }
+  ],
+  "projects": [
+    {
+      "id": "p1",
+      "title": "Design system dashboard",
+      "description": "Component library and documentation site with token-driven theming and live previews.",
+      "techStack": ["React", "TypeScript", "Tailwind"],
+      "liveUrl": "https://example.com",
+      "repoUrl": "https://github.com"
+    },
+    {
+      "id": "p2",
+      "title": "Realtime collaboration board",
+      "description": "Kanban-style board with optimistic updates, presence, and conflict-free merges.",
+      "techStack": ["React", "Node", "WebSockets"],
+      "liveUrl": "https://example.com",
+      "repoUrl": "https://github.com"
+    },
+    {
+      "id": "p3",
+      "title": "Analytics micro-frontends",
+      "description": "Federated modules for embeddable charts with shared design tokens and lazy routes.",
+      "techStack": ["React", "Vite", "Node"],
+      "liveUrl": "https://example.com",
+      "repoUrl": "https://github.com"
+    },
+    {
+      "id": "p4",
+      "title": "Marketing site refresh",
+      "description": "SaaS landing experience with scroll storytelling, CMS hooks, and A/B-ready sections.",
+      "techStack": ["React", "TypeScript", "Tailwind"],
+      "liveUrl": "https://example.com",
+      "repoUrl": "https://github.com"
+    }
+  ],
+  "contacts": []
+}

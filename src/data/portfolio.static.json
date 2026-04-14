@@ -1,0 +1,101 @@
+{
+  "profile": {
+    "name": "Rithik Ranjan",
+    "roleTitle": "Associate Software Developer",
+    "phone": "+91 62067 31282",
+    "email": "rithikranjan09@gmail.com",
+    "linkedinUrl": "https://www.linkedin.com/",
+    "githubUrl": "https://github.com/",
+    "location": "Chandigarh, IN",
+    "professionalSummary": "Associate Software Developer with 3 years of experience building scalable, high-performance web applications. Strong expertise in React, Redux, and modern frontend tooling, with hands-on experience delivering AI-driven products and multi-tenant CRM platforms in Agile environments.",
+    "typedPhrases": [
+      "Associate Software Developer shipping React at scale.",
+      "3+ years on CRM platforms and AI-driven product UI.",
+      "Performance: code splitting, lazy loading, and lean bundles.",
+      "Redux, React Query, and tested flows with Jest & RTL."
+    ],
+    "skillsPhrases": [
+      "Associate Software Developer",
+      "Frontend Developer",
+      "React Developer",
+      "Product Engineer"
+    ],
+    "hero": {
+      "eyebrow": "Associate Software Developer · 3 years",
+      "headlineSupport": "I build fast, accessible interfaces for complex domains.",
+      "focusLabel": "Focus",
+      "focusValue": "React product UI, CRM workflows & AI-assisted experiences",
+      "stackLabel": "Stack",
+      "stackValue": "React · Redux · TypeScript · MUI · Node.js",
+      "basedLabel": "Based",
+      "basedValue": "Chandigarh, IN · Remote-friendly"
+    },
+    "about": {
+      "sectionSubtitle": "Three years delivering production frontends at Bluebash — from multi-tenant CRM surfaces to AI voice-agent products — with a bias for predictable state and polished UX.",
+      "lead": "I work at the intersection of product requirements and implementation detail: composable components, validated forms, resilient data layers, and interfaces that stay responsive as data and AI outputs evolve.",
+      "bullets": [
+        "Multi-tenant CRM UI for campaigns, offers, routing, and pools",
+        "AI voice-agent platform UI with MUI and cross-device layouts",
+        "Performance work: splitting, lazy routes, memoization, lean bundles"
+      ],
+      "yearsHighlight": "3+",
+      "yearsCaption": "Years building production web interfaces"
+    },
+    "education": {
+      "degree": "Master of Computer Application",
+      "school": "Chandigarh University",
+      "period": "May 2021 – June 2023",
+      "detail": "CGPA: 8.2 / 10"
+    }
+  },
+  "skills": [
+    { "id": "s1", "name": "React.js", "level": 92, "category": "frontend" },
+    { "id": "s2", "name": "TypeScript / JavaScript (ES6+)", "level": 90, "category": "frontend" },
+    { "id": "s3", "name": "Redux & Context API", "level": 88, "category": "frontend" },
+    { "id": "s4", "name": "React Query", "level": 84, "category": "frontend" },
+    { "id": "s5", "name": "React Hook Form & Zod", "level": 86, "category": "frontend" },
+    { "id": "s6", "name": "Material UI (MUI)", "level": 88, "category": "frontend" },
+    { "id": "s7", "name": "HTML / CSS & responsive UI", "level": 90, "category": "frontend" },
+    { "id": "s8", "name": "Webpack & Vite", "level": 82, "category": "tools" },
+    { "id": "s9", "name": "Jest & React Testing Library", "level": 85, "category": "tools" },
+    { "id": "s10", "name": "Git / GitHub · Jira · Agile/Scrum", "level": 86, "category": "tools" },
+    { "id": "s11", "name": "Postman", "level": 78, "category": "tools" },
+    { "id": "s12", "name": "Node.js", "level": 74, "category": "others" },
+    { "id": "s13", "name": "REST APIs & integration", "level": 82, "category": "others" }
+  ],
+  "projects": [
+    {
+      "id": "p-crm",
+      "title": "Multi-tenant CRM platform",
+      "description": "Responsive UI for campaigns, offers, upsells, downsells, payment routing, and pool management. Redux-driven data flow, React Hook Form with validation, and MUI for a consistent, accessible design system across tenants.",
+      "techStack": ["React", "Redux", "React Hook Form", "MUI", "TypeScript"],
+      "liveUrl": "#",
+      "repoUrl": "#"
+    },
+    {
+      "id": "p-ai-voice",
+      "title": "White-label AI voice agent application",
+      "description": "Interfaces for a white-label AI voice agent product used for appointment scheduling, order taking, and support. Built with React and MUI, tuned for responsive layouts and close collaboration with backend teams integrating AI capabilities.",
+      "techStack": ["React", "MUI", "REST APIs", "TypeScript"],
+      "liveUrl": "#",
+      "repoUrl": "#"
+    }
+  ],
+  "experience": [
+    {
+      "id": "e-bluebash",
+      "role": "Associate Software Developer",
+      "company": "Bluebash — Chandigarh, IN",
+      "period": "July 2023 – Present",
+      "summary": "Build and optimize high-traffic React applications with emphasis on performance, testing, and maintainable state for AI-assisted and CRM workflows.",
+      "highlights": [
+        "Reduced load times by up to ~30% using code splitting, lazy loading, and memoization.",
+        "Shipped AI-powered features with real-time visualization and dynamic UI backed by REST APIs.",
+        "Tuned Webpack and Vite setups for ~25% faster initial loads and leaner bundles.",
+        "Standardized complex state with Redux and Context for predictable AI-driven content.",
+        "Maintained 90%+ coverage with Jest and React Testing Library.",
+        "Delivered iteratively in Agile sprints with reviews, planning, and tight design–dev alignment."
+      ]
+    }
+  ]
+}
